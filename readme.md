@@ -1,270 +1,191 @@
 <div align="center">
 
-<img src="./assets/hero-banner.png" width="100%" alt="Moloy Krishna Paul - Full Stack Web Developer" />
+<h1>Moloy Krishna Paul</h1>
+
+<h3>Full Stack Software Engineer &nbsp;·&nbsp; Backend AI Engineer &nbsp;·&nbsp; QA-Driven Architect</h3>
+
+<p>
+  Building scalable multi-tenant platforms, type-safe monorepos, and production AI workflows with Next.js, NestJS, PostgreSQL, and TypeScript.
+</p>
+
+<p>
+  <a href="https://moloy.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-moloy.is--a.dev-4F46E5?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/iMoloy"><img src="https://img.shields.io/badge/LinkedIn-iMoloy-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/iMoloy"><img src="https://img.shields.io/badge/GitHub-@iMoloy-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:moloykrishnapaul@gmail.com"><img src="https://img.shields.io/badge/Email-moloykrishnapaul@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://wa.me/8801521390385"><img src="https://img.shields.io/badge/WhatsApp-Connect-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <img src="https://komarev.com/ghpvc/?username=iMoloy&label=Profile+Views&color=4F46E5&style=flat-square" alt="Profile Views" />
+</p>
 
 </div>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=A5B4FC&center=true&vCenter=true&width=780&lines=Full+Stack+Web+Developer+%F0%9F%9A%80;React+%26+Next.js+Specialist+%E2%9A%A1;Node.js+%26+Express+Expert+%F0%9F%9B%A0%EF%B8%8F;Building+Scalable+Web+Applications;QA+Engineer+%40+DigitX+%F0%9F%A7%AA" alt="Typing SVG" />
-</div>
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge&logo=google-chrome&logoColor=white)](https://moloy.is-a.dev)&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/iMoloy)&nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iMoloy)&nbsp;
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moloykrishnapaul@gmail.com)&nbsp;
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/8801521390385)
-
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=iMoloy&label=Profile+Views&color=a5b4fc&style=flat-square" alt="Profile Views" />
-</div>
-
-<br />
 
 ---
 
-<div align="center">
-  <h2>🧑‍💻 About Me</h2>
-
-  <p>
-    <img src="https://img.shields.io/badge/Role-Junior%20Full%20Stack%20Developer-7aa2f7?style=for-the-badge&logo=code&logoColor=white" alt="Role" />
-    <a href="#">
-      <img src="https://img.shields.io/badge/Intern-Front--End%20AI%20%40%20FlyRank%20AI-ffb86c?style=for-the-badge&logo=robot&logoColor=white" alt="Experience FlyRank" />
-    </a>
-    &nbsp;
-    <a href="https://digitxgroup.com">
-      <img src="https://img.shields.io/badge/Experience-QA%20Engineer%20%40%20DIGITX-bb9af7?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Experience DIGITX" />
-    </a>
-  </p>
-</div>
+## Engineering Profile
 
 ```ts
-interface Developer {
+interface EngineerProfile {
   name: string;
-  title: string;
+  role: string;
   experience: string[];
   location: string;
-  coreTechStack: string[];
-  currentFocus: string[];
+  coreStack: string[];
+  aiAndArchitecture: string[];
   qaAdvantage: string;
   openToOpportunities: boolean;
 }
 
-const moloy: Developer = {
+const moloy: EngineerProfile = {
   name: "Moloy Krishna Paul",
-  title: "Junior Full Stack Developer",
-  experience: ["Front-End AI Engineer @ FlyRank AI", "QA Engineer @ DIGITX"],
-  location: "Bangladesh",
-  coreTechStack: [
-    "React.js",
-    "Next.js",
-    "Node.js",
-    "Express.js",
-    "MongoDB",
-    "REST APIs",
+  role: "Full Stack Web & Backend AI Engineer",
+  experience: [
+    "Backend AI Engineer @ FlyRank AI (Nov 2026 – Present)",
+    "Front-End AI Engineer @ FlyRank AI (Aug 2026 – Nov 2026)",
+    "QA Engineer @ DIGITX (Nov 2025 – Mar 2026)",
   ],
-  currentFocus: ["Next.js App Router", "Better Auth", "TypeScript"],
-  qaAdvantage:
-    "QA background ensures high API reliability and clean code quality",
+  location: "Bangladesh",
+  coreStack: [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Node.js",
+    "NestJS",
+    "Express.js",
+    "PostgreSQL",
+    "Prisma",
+    "MongoDB",
+  ],
+  aiAndArchitecture: [
+    "Turborepo & pnpm Monorepos",
+    "REST APIs & RBAC",
+    "Vercel AI SDK / Gemini / Claude",
+  ],
+  qaAdvantage: "QA-first mindset ensuring API reliability, edge-case coverage, and clean architecture",
   openToOpportunities: true,
 };
 ```
----
-<div align="center">
-  <h2>🛠️ Skills & Technologies</h2>
 
-### 🌐 Languages & Frontend
+### Experience Highlights
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=for-the-badge&logo=tailwind-css&logoColor=38BDF8)
-
-### ⚙️ Backend & APIs
-
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-### 🗄️ Database & Auth
-
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Better Auth](https://img.shields.io/badge/Better%20Auth-191919?style=for-the-badge&logo=shield&logoColor=F5A623)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=json-web-tokens&logoColor=white)
-
-### 🛠️ Tools & Technologies
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
-### 🤝 Soft Skills
-
-![Problem Solving](https://img.shields.io/badge/Problem%20Solving-4F46E5?style=for-the-badge)
-![Adaptability](https://img.shields.io/badge/Adaptability-059669?style=for-the-badge)
-![Communication](https://img.shields.io/badge/Communication-D97706?style=for-the-badge)
-
-</div>
+| Role & Organization | Period | Focus & Key Outcomes |
+| :--- | :--- | :--- |
+| **Backend AI Engineer** — [FlyRank AI](https://flyrank.ai) *(Remote)* | Nov 2026 – Present | Building backend AI pipelines, API orchestration, and scalable server workflows powering AI-driven web products. |
+| **Front-End AI Engineer** — [FlyRank AI](https://flyrank.ai) *(Intern, Remote)* | Aug 2026 – Nov 2026 | Engineered responsive React & Next.js applications, reusable UI component systems, and streaming AI workflows. |
+| **QA Engineer** — [DIGITX](https://digitxgroup.com) *(Full-Time, Remote)* | Nov 2025 – Mar 2026 | Executed manual & automated regression suites, verified 50+ critical bug fixes, and standardized QA practices across 3 cross-functional teams. |
 
 ---
 
-<div align="center">
-  <h2>📂 Featured Projects</h2>
-</div>
+## Featured Systems & Projects
 
-<table width="100%" border="0" cellpadding="15" cellspacing="0">
-
+<table>
   <tr>
-    <td width="50%" valign="top" align="center">
+    <td width="50%" valign="top">
       <h3>🏋️ Fitora</h3>
-      <p>A modern health and fitness application tailored for achieving personal goals and tracking progress.</p>
+      <p><b>AI-Powered Fitness & Gym Ecosystem</b> — Collaborative 6-developer platform featuring monochrome luxury UI, QR turnstile entry, biometric telemetry, Gemini AI coaching, and bKash/Nagad/Stripe billing.</p>
       <p>
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
-        <img src="https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
-        <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-        <img src="https://img.shields.io/badge/Tailwind-0F172A?style=flat-square&logo=tailwind-css&logoColor=38BDF8" alt="Tailwind CSS" />
+        <code>Next.js 16</code> · <code>React 19</code> · <code>TypeScript</code> · <code>Express.js</code> · <code>MongoDB</code> · <code>Tailwind CSS</code>
       </p>
-      <br/>
-      <a href="https://fitora-fitness.vercel.app">
-        <img src="https://img.shields.io/badge/🌐_Live_Demo-0052CC?style=for-the-badge" alt="Live Demo" />
-      </a>
-      <br/><br/>
-      <a href="https://github.com/Developer-Moy/Fitora">
-        <img src="https://img.shields.io/badge/🎨_Frontend-181717?style=for-the-badge&logo=github" alt="Frontend Repo" />
-      </a>
-      &nbsp;
-      <a href="https://github.com/Developer-Moy/Fitora">
-        <img src="https://img.shields.io/badge/⚙️_Backend-181717?style=for-the-badge&logo=github" alt="Backend Repo" />
-      </a>
+      <p>
+        <a href="https://fitora-fitness.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-4F46E5?style=flat-square" alt="Fitora Live" /></a>
+        <a href="https://github.com/Developer-Moy/Fitora"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github" alt="Fitora Repo" /></a>
+      </p>
     </td>
-    <td width="50%" valign="top" align="center">
-      <h3>🐾 PawMatch AI</h3>
-      <p>PawMatchAI is a modern, full-stack pet adoption platform that uses AI to match adopters with their ideal companion.</p>
+    <td width="50%" valign="top">
+      <h3>⚡ GridSense</h3>
+      <p><b>Smart Building Energy Intelligence Platform</b> — Multi-tenant monorepo ingesting 50,000+ time-series meter readings across a 5-tier facility hierarchy with Z-score anomaly detection, carbon tracking, and 5-tier RBAC.</p>
       <p>
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
-        <img src="https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
-        <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-        <img src="https://img.shields.io/badge/Tailwind-0F172A?style=flat-square&logo=tailwind-css&logoColor=38BDF8" alt="Tailwind CSS" />
-        <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
+        <code>Next.js 16</code> · <code>React 19</code> · <code>NestJS</code> · <code>TypeScript</code> · <code>PostgreSQL</code> · <code>Prisma</code>
       </p>
-      <br/>
-      <a href="https://pawmatchai.vercel.app">
-        <img src="https://img.shields.io/badge/🌐_Live_Demo-0052CC?style=for-the-badge" alt="Live Demo" />
-      </a>
-      <br/><br/>
-      <a href="https://github.com/iMoloy/pawmatchai">
-        <img src="https://img.shields.io/badge/🎨_Frontend-181717?style=for-the-badge&logo=github" alt="Frontend Repo" />
-      </a>
-      &nbsp;
-      <a href="https://github.com/iMoloy/pawmatchai-server">
-        <img src="https://img.shields.io/badge/⚙️_Backend-181717?style=for-the-badge&logo=github" alt="Backend Repo" />
-      </a>
+      <p>
+        <a href="https://gridsense.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-4F46E5?style=flat-square" alt="GridSense Live" /></a>
+        <a href="https://github.com/iMoloy/GridSense"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github" alt="GridSense Repo" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 LearnHub</h3>
+      <p><b>Full-Stack Learning Management System</b> — Monorepo featuring course catalog, skill quizzes, verifiable certificates, community forum, admin CRUD, Google OAuth 2.0, JWT sessions, and security hardening.</p>
+      <p>
+        <code>Next.js 16</code> · <code>React 19</code> · <code>Express.js</code> · <code>TypeScript</code> · <code>PostgreSQL</code> · <code>Prisma</code>
+      </p>
+      <p>
+        <a href="https://learnhub-learning.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-4F46E5?style=flat-square" alt="LearnHub Live" /></a>
+        <a href="https://github.com/iMoloy/LearnHub"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github" alt="LearnHub Repo" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛍️ ShoppingMall</h3>
+      <p><b>Luxury E-Commerce & SaaS Operations Monorepo</b> — Turborepo architecture with shared TypeScript packages, multi-currency cart sync, JWT access/refresh rotation, webhook verification, and admin audit logs.</p>
+      <p>
+        <code>Turborepo</code> · <code>Next.js 16</code> · <code>NestJS</code> · <code>TypeScript</code> · <code>PostgreSQL</code> · <code>Prisma</code>
+      </p>
+      <p>
+        <a href="https://github.com/iMoloy/ShoppingMall"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github" alt="ShoppingMall Repo" /></a>
+      </p>
     </td>
   </tr>
 </table>
 
----
+<details>
+<summary><b>More Selected Projects & Open Source Tooling</b></summary>
 
-<div align="center">
-  <h2>🏅 Highlights</h2>
+<br />
 
-| 🏆 Achievement     | 📌 Details                                                   |
-| :----------------- | :----------------------------------------------------------- |
-| ⚡ Full-Stack Apps | Built production-ready React, Next.js & Node.js applications |
-| 🤖 AI Engineering | Integrated AI workflows and APIs to enhance web applications |
-| 🛡️ Auth Systems    | Strong knowledge of Authentication flows (JWT, Better Auth)  |
-| 📱 Responsive UI   | Pixel-perfect mobile-first designs with Tailwind CSS         |
-| 🔗 REST APIs       | Designed and documented scalable RESTful backend services    |
-| 🧪 Testing & QA    | Background in Manual & Regression Testing                    |
+| Project | Summary | Core Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **BriefCraft** | Production AI content brief generator with audience personas, SEO tiers & editorial outlines | Next.js, TypeScript, Vercel AI SDK, Claude | [Live](https://capstone-final-lyart.vercel.app/) · [Code](https://github.com/iMoloy/capstone-final) |
+| **PawMatch AI** | AI pet adoption platform with Gemini Vision matching & shelter locator | Next.js, Express, MongoDB, TypeScript | [Live](https://pawmatchai.vercel.app) · [Code](https://github.com/iMoloy/pawmatchai) |
+| **Cognix** | AI prompt marketplace with creator payouts, Better Auth & Stripe checkout | Next.js, Express, MongoDB, Better Auth | [Code](https://github.com/iMoloy/cognix) |
+| **i3wmdots / bspwmdots** | Modular Arch Linux desktop environments with 8 live themes, Polybar & Eww bars | Arch Linux, i3, BSPWM, Polybar, Bash | [i3wmdots](https://github.com/iMoloy/i3wmdots) · [bspwmdots](https://github.com/iMoloy/bspwmdots) |
+| **Moy VS Code Theme** | Published dark theme with subtle borders for clean visual hierarchy | VS Code Extension API, JSON | [Code](https://github.com/iMoloy/MoyVScodeTheme) |
 
-</div>
-
----
-
-<div align="center">
-  <h2>🎓 Education & Certifications</h2>
-
-  <table align="center" width="100%" border="0" cellpadding="15" cellspacing="0">
-    <tr>
-      <td width="50%" align="center" valign="top">
-        <img src="https://img.shields.io/badge/Full%20Stack%20Dev-2026-00C853?style=for-the-badge&logo=code&logoColor=white" alt="Full Stack Dev" /><br /><br />
-        <b>Complete Full Stack Web Dev</b><br />
-        <i>🏫 Programming Hero — 2026</i>
-      </td>
-      <td width="50%" align="center" valign="top">
-        <img src="https://img.shields.io/badge/BSS-2020-607D8B?style=for-the-badge&logo=university&logoColor=white" alt="BSS" /><br /><br />
-        <b>Bachelor of Social Science</b><br />
-        <i>🏛️ MM College — 2020</i>
-      </td>
-    </tr>
-  </table>
-
-  <br />
-
-  <h3>📜 Featured Certifications</h3>
-  <p>
-    <a href="https://simpli-web.app.link/e/dg5jnzNBWXb">
-      <img src="https://img.shields.io/badge/Full%20Stack%20Developer%20Course-Simplilearn-FF6C37?style=flat-square&logo=checkmarx&logoColor=white" alt="Full Stack Developer Course" />
-    </a>
-    &nbsp;
-    <a href="https://simpli-web.app.link/e/aDurUJPA2Yb">
-      <img src="https://img.shields.io/badge/Intro%20to%20Front--End%20Dev-Simplilearn-FF6C37?style=flat-square&logo=checkmarx&logoColor=white" alt="Intro to Front-End Dev" />
-    </a>
-  </p>
-</div>
+</details>
 
 ---
 
-<div align="center">
-  <h2>📊 GitHub Analytics</h2>
+## Technical Stack
 
-  <table width="100%" border="0" cellpadding="8" cellspacing="0">
-    <tr>
-      <td width="50%" align="center">
-        <img src="https://raw.githubusercontent.com/iMoloy/iMoloy/main/github-stats/overview.svg" width="100%" alt="GitHub Stats" />
-      </td>
-      <td width="50%" align="center">
-        <img src="https://streak-stats.demolab.com?user=iMoloy&theme=tokyonight&hide_border=true" width="100%" alt="GitHub Streak" />
-      </td>
-    </tr>
-  </table>
+| Domain | Technologies |
+| :--- | :--- |
+| **Frontend** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwind-css&logoColor=38BDF8) |
+| **Backend & APIs** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-FF6C37?style=flat-square&logo=postman&logoColor=white) |
+| **Databases & ORM** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![Neon](https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=neon&logoColor=black) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square) |
+| **AI & Auth** | ![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-000000?style=flat-square&logo=vercel&logoColor=white) ![Anthropic Claude](https://img.shields.io/badge/Claude-191919?style=flat-square&logo=anthropic&logoColor=white) ![Google Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![Google OAuth](https://img.shields.io/badge/OAuth_2.0-4285F4?style=flat-square&logo=google&logoColor=white) ![Better Auth](https://img.shields.io/badge/Better_Auth-191919?style=flat-square) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
+| **Tooling & OS** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Turborepo](https://img.shields.io/badge/Turborepo-EF4444?style=flat-square&logo=turborepo&logoColor=white) ![pnpm](https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white) ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white) |
 
+---
 
-<br /><br />
+## Education & Certifications
 
-  <h3>🏆 GitHub Trophies</h3>
-  <p align="center">
-    <img src="https://github-trophies.vercel.app/?username=iMoloy&theme=tokyonight&no-bg=false&no-frame=true&column=6&margin-w=10&margin-h=10" alt="GitHub Trophies" />
-  </p>
+| Credential | Institution | Year / Status | Links |
+| :--- | :--- | :--- | :--- |
+| **Complete Full Stack Web Development (Batch 13)** | Programming Hero | Jan 2026 – Jun 2026 | [Verified Certificate](https://drive.google.com/file/d/1Af211Jj5Y88vC9te3Ebd_UXUirH2EOpr/view?usp=sharing) |
+| **Software Engineering & QA Certifications** | Simplilearn | Completed | [Full Stack Dev](https://simpli-web.app.link/e/WyrBZL7KRXb) · [Front-End Dev](https://simpli-web.app.link/e/aDurUJPA2Yb) · [Software Testing](https://simpli-web.app.link/e/dg5jnzNBWXb) · [Automation Testing](https://simpli-web.app.link/e/PsIJt61YQYb) |
+| **Master of Social Science (MSS)** | Govt. Michael Madhusudan College | Ongoing | — |
+| **Bachelor of Social Science (BSS)** | Govt. Michael Madhusudan College | Completed | — |
 
-</div>
+---
+
+## GitHub Analytics
+
+<table width="100%" border="0" cellpadding="8" cellspacing="0">
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/iMoloy/iMoloy/main/github-stats/overview.svg" width="100%" alt="GitHub Overview Stats" />
+    </td>
+    <td width="50%" align="center">
+      <img src="https://streak-stats.demolab.com?user=iMoloy&theme=tokyonight&hide_border=true" width="100%" alt="GitHub Streak Stats" />
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://github-trophies.vercel.app/?username=iMoloy&theme=tokyonight&no-bg=false&no-frame=true&column=6&margin-w=10&margin-h=10" alt="GitHub Trophies" />
+</p>
 
 ---
 
 <div align="center">
-  <h3>💬 Dev Philosophy</h3>
-  <i>"First, solve the problem. Then, write the code.<br/>
-  Always maintain clean architecture and user-centric design."</i>
-
-<br/><br/>
-⭐ <b>If you find my work valuable, consider giving a star!</b> ⭐
-
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%" alt="Footer Wave" />
-  <p>Made with ❤️ by <b>Moloy Krishna Paul</b> &nbsp;|&nbsp; <i>"Architecting seamless user experiences and reliable codebases."</i></p>
+  <sub><b>Moloy Krishna Paul</b> &nbsp;·&nbsp; Quality-first engineering across full-stack systems and AI interfaces.</sub>
 </div>
