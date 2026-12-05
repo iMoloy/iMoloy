@@ -69,7 +69,7 @@ const moloy: EngineerProfile = {
 
 | Role & Organization | Period | Focus & Key Outcomes |
 | :--- | :--- | :--- |
-| **Backend AI Engineer** — [FlyRank AI](https://flyrank.ai) *(Remote)* | Nov 2026 – Present | Building backend AI pipelines, API orchestration, and scalable server workflows powering AI-driven web products. |
+| **Backend AI Engineer** — [FlyRank AI](https://flyrank.ai) *(Intern, Remote)* | Nov 2026 – Present | Building backend AI pipelines, API orchestration, and scalable server workflows powering AI-driven web products. |
 | **Front-End AI Engineer** — [FlyRank AI](https://flyrank.ai) *(Intern, Remote)* | Aug 2026 – Nov 2026 | Engineered responsive React & Next.js applications, reusable UI component systems, and streaming AI workflows. |
 | **QA Engineer** — [DIGITX](https://digitxgroup.com) *(Full-Time, Remote)* | Nov 2025 – Mar 2026 | Executed manual & automated regression suites, verified 50+ critical bug fixes, and standardized QA practices across 3 cross-functional teams. |
 
@@ -104,24 +104,25 @@ const moloy: EngineerProfile = {
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎓 LearnHub</h3>
-      <p><b>Full-Stack Learning Management System</b> — Monorepo featuring course catalog, skill quizzes, verifiable certificates, community forum, admin CRUD, Google OAuth 2.0, JWT sessions, and security hardening.</p>
+      <h3>🐾 PawMatch AI</h3>
+      <p><b>AI-Powered Pet Adoption Platform</b> — Full-stack adoption platform featuring Gemini Vision photo auto-fill, swipe lifestyle matching, GPS shelter locator, and real-time application status tracking.</p>
       <p>
-        <code>Next.js 16</code> · <code>React 19</code> · <code>Express.js</code> · <code>TypeScript</code> · <code>PostgreSQL</code> · <code>Prisma</code>
+        <code>Next.js 16</code> · <code>React 19</code> · <code>Express.js</code> · <code>TypeScript</code> · <code>MongoDB</code> · <code>Gemini Vision</code>
       </p>
       <p>
-        <a href="https://learnhub-learning.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-4F46E5?style=flat-square" alt="LearnHub Live" /></a>
-        <a href="https://github.com/iMoloy/LearnHub"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github" alt="LearnHub Repo" /></a>
+        <a href="https://pawmatchai.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-4F46E5?style=flat-square" alt="PawMatch AI Live" /></a>
+        <a href="https://github.com/iMoloy/pawmatchai"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github" alt="PawMatch AI Repo" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🛍️ ShoppingMall</h3>
-      <p><b>Luxury E-Commerce & SaaS Operations Monorepo</b> — Turborepo architecture with shared TypeScript packages, multi-currency cart sync, JWT access/refresh rotation, webhook verification, and admin audit logs.</p>
+      <h3>🧠 Cognix</h3>
+      <p><b>AI Prompt Sharing & Marketplace</b> — Full-stack platform for discovering and monetizing AI prompts with Better Auth (Google OAuth &amp; JWT), Stripe Elements checkout, 70% creator payouts, and Gemini runner.</p>
       <p>
-        <code>Turborepo</code> · <code>Next.js 16</code> · <code>NestJS</code> · <code>TypeScript</code> · <code>PostgreSQL</code> · <code>Prisma</code>
+        <code>Next.js 15</code> · <code>React 19</code> · <code>Express.js</code> · <code>MongoDB</code> · <code>Better Auth</code> · <code>Stripe</code>
       </p>
       <p>
-        <a href="https://github.com/iMoloy/ShoppingMall"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github" alt="ShoppingMall Repo" /></a>
+        <a href="https://cognix-client.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-4F46E5?style=flat-square" alt="Cognix Live" /></a>
+        <a href="https://github.com/iMoloy/cognix"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github" alt="Cognix Repo" /></a>
       </p>
     </td>
   </tr>
@@ -134,10 +135,10 @@ const moloy: EngineerProfile = {
 
 | Project | Summary | Core Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **BriefCraft** | Production AI content brief generator with audience personas, SEO tiers & editorial outlines | Next.js, TypeScript, Vercel AI SDK, Claude | [Live](https://capstone-final-lyart.vercel.app/) · [Code](https://github.com/iMoloy/capstone-final) |
-| **PawMatch AI** | AI pet adoption platform with Gemini Vision matching & shelter locator | Next.js, Express, MongoDB, TypeScript | [Live](https://pawmatchai.vercel.app) · [Code](https://github.com/iMoloy/pawmatchai) |
-| **Cognix** | AI prompt marketplace with creator payouts, Better Auth & Stripe checkout | Next.js, Express, MongoDB, Better Auth | [Code](https://github.com/iMoloy/cognix) |
-| **i3wmdots / bspwmdots** | Modular Arch Linux desktop environments with 8 live themes, Polybar & Eww bars | Arch Linux, i3, BSPWM, Polybar, Bash | [i3wmdots](https://github.com/iMoloy/i3wmdots) · [bspwmdots](https://github.com/iMoloy/bspwmdots) |
+| **LearnHub** | Full-stack LMS monorepo with quizzes, verifiable certificates, Google OAuth &amp; admin CRUD | Next.js 16, Express, TypeScript, PostgreSQL, Prisma | [Live](https://learnhub-learning.vercel.app) · [Code](https://github.com/iMoloy/LearnHub) |
+| **ShoppingMall** | Turborepo luxury e-commerce SaaS monorepo with JWT rotation &amp; audit logs | Turborepo, Next.js 16, NestJS, PostgreSQL, Prisma | [Code](https://github.com/iMoloy/ShoppingMall) |
+| **BriefCraft** | Production AI content brief generator with audience personas, SEO tiers &amp; editorial outlines | Next.js, TypeScript, Vercel AI SDK, Claude | [Live](https://capstone-final-lyart.vercel.app/) · [Code](https://github.com/iMoloy/capstone-final) |
+| **i3wmdots / bspwmdots** | Modular Arch Linux desktop environments with 8 live themes, Polybar &amp; Eww bars | Arch Linux, i3, BSPWM, Polybar, Bash | [i3wmdots](https://github.com/iMoloy/i3wmdots) · [bspwmdots](https://github.com/iMoloy/bspwmdots) |
 | **Moy VS Code Theme** | Published dark theme with subtle borders for clean visual hierarchy | VS Code Extension API, JSON | [Code](https://github.com/iMoloy/MoyVScodeTheme) |
 
 </details>
